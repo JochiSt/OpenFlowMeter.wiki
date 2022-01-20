@@ -2,10 +2,10 @@
 The simulations of the current source have been done by using [LTSpiceXVII](https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html). The source file of the simulation are inside this repository at [simulations/CurrentSource](https://github.com/JochiSt/OpenFlowMeter/tree/main/simulations/CurrentSource).
 
 The schematic is shown in the image below.
-![](https://github.com/JochiSt/OpenFlowMeter/blob/2cb3962a99824d058e180917b58b0664a2c50f8d/simulations/CurrentSource/images/current_source_mod_v1_schematic.PNG)
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/CurrentSource/images/current_source_mod_v1_schematic.PNG)
 
 ## output current vs. input voltage
-![](https://github.com/JochiSt/OpenFlowMeter/blob/2cb3962a99824d058e180917b58b0664a2c50f8d/simulations/CurrentSource/images/current_source_mod_v1_Iout_vs_Uin.PNG)
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/CurrentSource/images/current_source_mod_v1_Iout_vs_Uin.PNG)
 
 **NOTE:** The maximal current as well as the current measurement branch has to be optimized after the first prototype.
 
@@ -14,9 +14,13 @@ There is a slight dependency of the output current on the load resistance - here
 
 Assuming a fully linear relation this results in 2 mA/30°C = 0.067 mA/°C. Nevertheless, this dependency is no reason to worry about, because the current through the PT100 gets measured and thus it can be analysed as well.
 
-![](https://github.com/JochiSt/OpenFlowMeter/blob/8c75ae5afe6fff279b9ce62e59a66857be241563/simulations/CurrentSource/images/current_source_mod_v1_current_vs_PT100.png)
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/CurrentSource/images/current_source_mod_v1_current_vs_PT100.png)
 
 ### reducing the current dependency on the PT100 resistance
 In case the current dependency is a problem - or a lower dependency is needed - R7 can be increased but the maximal current has to be optimised again.
 
 # PWM Filter
+The PWM filter simulation has been performed using a pulsed voltage source, and the settings, which would be used inside the STM32.
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/PWMFilter/images/PWMfilter_sch.PNG)
+
+The files can be found in [simulations/PWMFilter](https://github.com/JochiSt/OpenFlowMeter/tree/main/simulations/PWMFilter)
