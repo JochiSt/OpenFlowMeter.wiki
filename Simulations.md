@@ -24,3 +24,9 @@ The PWM filter simulation has been performed using a pulsed voltage source, and 
 ![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/PWMFilter/images/PWMfilter_sch.PNG)
 
 The files can be found in [simulations/PWMFilter](https://github.com/JochiSt/OpenFlowMeter/tree/main/simulations/PWMFilter)
+
+## AC transfer
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/PWMFilter/images/ACtransfer.png)
+The cutoff frequency of 142Hz should be low enough, when using the PWM output in the O(10kHz) region.
+
+For the measurement of the 3dB point [this help](https://electronics.stackexchange.com/questions/544939/finding-corner-frequency-using-measure-in-ltspice) has been useful.
