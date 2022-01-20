@@ -16,4 +16,7 @@ Assuming a fully linear relation this results in 2 mA/30°C = 0.067 mA/°C. Neve
 
 ![](https://github.com/JochiSt/OpenFlowMeter/blob/8c75ae5afe6fff279b9ce62e59a66857be241563/simulations/CurrentSource/images/current_source_mod_v1_current_vs_PT100.png)
 
+### reducing the current dependency on the PT100 resistance
+In case the current dependency is a problem - or a lower dependency is needed - R7 can be increased but the maximal current has to be optimised again.
+
 # PWM Filter
