@@ -9,4 +9,11 @@ The schematic is shown in the image below.
 
 **NOTE:** The maximal current as well as the current measurement branch has to be optimized after the first prototype.
 
+## output current vs. load resistance
+There is a slight dependency of the output current on the load resistance - here the resistance of the PT100 - observable. From the simulation, the inital current is about 14.7 mA at 100 Ohm (0°C), which lowers to 12.7 mA at 150 Ohm (130°C). 
+
+Assuming a fully linear relation this results in 2 mA/30°C = 0.067 mA/°C. Nevertheless, this dependency is no reason to worry about, because the current through the PT100 gets measured and thus it can be analysed as well.
+
+![](https://github.com/JochiSt/OpenFlowMeter/blob/8c75ae5afe6fff279b9ce62e59a66857be241563/simulations/CurrentSource/images/current_source_mod_v1_current_vs_PT100.png)
+
 # PWM Filter
