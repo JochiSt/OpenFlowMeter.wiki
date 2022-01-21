@@ -1,7 +1,15 @@
-Welcome to the OpenFlowMeter wiki!
+In general the methods used in this flowmeter are quite similar to hot wire anemometers. Many of the methods should be able to be adapted as well. 
+
+But why a different design?
+
+The reason is space and availability. For a hot wire anemometer, you need a wire with a certain length. This needs to be assembled and mounted into your gas flow. 
+
+A temperature sensor - from stock - has a small footprint and good commercial availability. By this, gas flows in small pipes can be measured.
+
+The uncertainty of the flow measurement depends on the speed of the gas around the sensor. If a low flow should be measured, decreasing the pipe diameter increases the speed of the gas. On the other hand, the pressure drop is increased.
 
 # Function
-The flow is measured via the amount of heat "removed" from a heated temperature sensor. Because a linear behaviour is important, a PT100 has been chosen.
+The flow is measured via the amount of heat "removed" from a heated temperature sensor. Because a linear behaviour is important, a PT100 has been chosen. These PT100 are available in small packages - either SMD or on a small ceramic substrate with wires attached.
 
 For normal currents at the order of 1mA are used to readout the resistance of the PT100 by measuring the voltage across the resistor. If we use a a higher current, the temperature sensor gets heated and measures a higher temperature than ambient. If there is a air flow over the sensor element, it gets cooled. 
 
