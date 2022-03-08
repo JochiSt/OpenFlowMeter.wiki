@@ -1,4 +1,6 @@
-## First Version
+Because the stages, which create the input for the ADC run partially at 24V, a solid input protection is needed. Otherwise the input might get destroyed.
+
+### First Version
 using a 1kOhm + 3V3 Zener diode in series.
 
 This causes a strange behaviour in current measured by the Flow Meter itself. Also the voltage shows the same behaviour.
