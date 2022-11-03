@@ -31,7 +31,7 @@ The cutoff frequency of 142Hz should be low enough, when using the PWM output in
 
 For the measurement of the 3dB point [this help](https://electronics.stackexchange.com/questions/544939/finding-corner-frequency-using-measure-in-ltspice) has been useful.
 
-## Switching Gain Amplifier
+# Switching Gain Amplifier
 During the evaluation of the first prototype, it has been figured out, that the resolution of the measured resistance - and via this the temperature - is okay, but leaves a lot of room for improvements. In revision 2 a switchable gain amplifier is implemented.    
 ![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/GainSwitchAmplifier/images/GainSwitchAmplifier_Schematic.png)
 
