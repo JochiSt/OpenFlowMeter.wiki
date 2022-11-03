@@ -30,3 +30,13 @@ The files can be found in [simulations/PWMFilter](https://github.com/JochiSt/Ope
 The cutoff frequency of 142Hz should be low enough, when using the PWM output in the O(10kHz) region.
 
 For the measurement of the 3dB point [this help](https://electronics.stackexchange.com/questions/544939/finding-corner-frequency-using-measure-in-ltspice) has been useful.
+
+## Switching Gain Amplifier
+During the evaluation of the first prototype, it has been figured out, that the resolution of the measured resistance - and via this the temperature - is okay, but leaves a lot of room for improvements. In revision 2 a switchable gain amplifier is implemented.    
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/GainSwitchAmplifier/images/GainSwitchAmplifier_Schematic.png)
+
+The amplification can be changed between 1 (simple buffer) and the factor defined by the resistors.
+The simulation shows the behaviour, which is expected.
+![](https://github.com/JochiSt/OpenFlowMeter/raw/main/simulations/GainSwitchAmplifier/images/GainSwitchAmplifier_Waveform.png)
+
+During operation one measurement will be done with unique gain and another one with a higher one. By this the resolution at small currents and voltages can be improved. Thus the resolution of the measured resistance will be increased as well.
